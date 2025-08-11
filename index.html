@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WEB DEV App</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">
+      <i class="fas fa-laptop" style="color: aqua; font-size: 50px;"></i><br>
+      <span class="app-name">WEB DEV</span>
+    </div>
+    <nav class="nav-link" id="navlink">
+      <a href="#about">About Us</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#services">Services</a>
+      <a href="#blog">Blog</a>
+      <button class="contact">Contact</button>
+    </nav>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+  </header>
+
+  <main>
+    <section class="section1">
+      <div class="text">
+        <p>Mobile and Web Apps</p>
+        <p>Developed Right the</p>
+        <p>First Time</p>
+        <div class="text1">
+          <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nisi placeat delectus laboriosam tempore veniam.</p>
+        </div>
+      </div>
+      <button class="lb">GET IN TOUCH</button>
+    </section>
+
+    <section class="section2" id="services">
+      <h3>Our Services</h3>
+      <div class="our-services">
+        <div class="items">
+          <i class="fas fa-mobile-alt"></i>
+          <span>Mobile App Development</span>
+          <p>We create fast, responsive, and user-friendly mobile apps tailored to your business needs. Whether it's Android, iOS, or cross-platform, we ensure high performance and seamless user experience.</p>
+        </div>
+        <div class="items">
+          <i class="fas fa-paint-brush"></i>
+          <span>App Design</span>
+          <p>Our creative team crafts visually appealing UI/UX designs. We focus on usability, accessibility, and brand identity to deliver intuitive interfaces that delight users.</p>
+        </div>
+        <div class="items">
+          <i class="fas fa-code"></i>
+          <span>Web Development</span>
+          <p>From static websites to dynamic web apps, we develop scalable, secure, and mobile-friendly websites using modern technologies like HTML5, CSS3, JavaScript, React, and more.</p>
+        </div>
+        <div class="items">
+          <i class="fas fa-network-wired"></i>
+          <span>Consumables</span>
+          <p>We offer IT infrastructure and networking solutions for businesses. Our services include server setup, network cabling, device maintenance, and cloud integration support.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById("navlink");
+      nav.classList.toggle("active");
+    }
+  </script>
+</body>
+</html>

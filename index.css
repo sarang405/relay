@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background-color: rgb(226, 220, 220);
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.app-name {
+  font-size: 24px;
+  font-weight: bold;
+  color: #007BFF;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-link a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+.contact {
+  padding: 5px 10px;
+  background-color: rgb(0, 255, 255);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Hamburger menu */
+.hamburger {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Section 1 */
+.section1 {
+  padding: 50px;
+  background-image: url('./respo.jpg');
+  background-repeat: no-repeat;
+  background-size:cover;
+  color: white;
+  text-align: left;
+}
+
+.section1 .text p {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.section1 .text1 p {
+  font-size: 16px;
+  margin-top: 10px;
+  max-width: 600px;
+}
+
+.lb {
+  padding: 10px 20px;
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  margin-top: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+.lb:hover {
+  background-color: #0056b3;
+}
+
+/* Section 2 */
+.section2 {
+  padding: 40px;
+  background-color: #f5f5f5;
+  text-align: center;
+}
+
+.section2 h3 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.our-services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.items {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.items i {
+  font-size: 30px;
+  color: steelblue;
+  margin-bottom: 10px;
+}
+
+.items span {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.items p {
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* Responsive Navbar */
+@media (max-width: 768px) {
+  .nav-link {
+    display: none;
+    flex-direction: column;
+    background-color: #eee;
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    padding: 10px;
+    border-radius: 5px;
+  }
+
+  .nav-link.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+ 
